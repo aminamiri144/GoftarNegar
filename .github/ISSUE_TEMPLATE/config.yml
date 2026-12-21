@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: گزارش امنیتی خصوصی
+    url: https://github.com/aminamiri144/GoftarNegar/security/advisories/new
+    about: برای گزارش آسیب‌پذیری امنیتی، لطفاً از این مسیر خصوصی استفاده کنید.
+  - name: مستندات و راهنمای فارسی
+    url: https://github.com/aminamiri144/GoftarNegar#readme
+    about: راهنمای نصب، شروع سریع و عیب‌یابی را ابتدا اینجا ببینید.

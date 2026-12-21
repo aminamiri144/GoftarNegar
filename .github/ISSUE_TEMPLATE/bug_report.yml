@@ -1,0 +1,78 @@
+name: گزارش باگ
+description: یک مشکل یا رفتار نادرست در گفتارنگار را گزارش کنید.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        سپاس از اینکه وقت می‌گذارید و مشکل را گزارش می‌کنید.
+        لطفاً **کلید API، متن رونویسی‌های شخصی و فایل‌های صوتی خصوصی** را در این فرم قرار ندهید.
+  - type: textarea
+    id: description
+    attributes:
+      label: توضیح مشکل
+      description: چه اتفاقی افتاد و انتظار داشتید چه اتفاقی بیفتد؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: مراحل بازتولید
+      placeholder: |
+        1. برنامه را اجرا کردم...
+        2. هات‌کی را زدم...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: نسخهٔ گفتارنگار
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: نسخهٔ ویندوز
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: install-type
+    attributes:
+      label: نوع نصب
+      options:
+        - فایل نصبی (GoftarNegar-Setup.exe)
+        - نسخهٔ قابل‌حمل (Portable ZIP)
+        - اجرا از سورس (python main.py)
+    validations:
+      required: true
+  - type: dropdown
+    id: provider-type
+    attributes:
+      label: نوع سرویس‌دهنده
+      options:
+        - سازگار با OpenAI (openai_compat)
+        - HTTP سفارشی (custom_http)
+        - هنوز تنظیم نشده / مطمئن نیستم
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: لاگ، پیام خطا یا اسکرین‌شات
+      description: هر خروجی یا تصویر مرتبط (بدون اطلاعات حساس).
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: بررسی‌های نهایی
+      options:
+        - label: Issues موجود را جست‌وجو کردم و مورد تکراری پیدا نکردم.
+          required: true
+        - label: این گزارش شامل کلید API یا اطلاعات شخصی حساس نیست.
+          required: true

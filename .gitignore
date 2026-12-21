@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.python-version
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Build / packaging ---
+build/
+dist/
+Output/
+*.spec.bak
+*.log
+
+# --- PyInstaller ---
+*.manifest
+*.toc
+
+# --- Runtime / user data (never commit) ---
+pending/
+*.wav
+*.tmp
+settings.json
+providers.json
+history.json
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Secrets ---
+.env
+*.key

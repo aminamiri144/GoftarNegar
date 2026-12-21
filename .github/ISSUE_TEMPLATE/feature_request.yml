@@ -1,0 +1,33 @@
+name: پیشنهاد ویژگی
+description: ایده یا قابلیت جدیدی برای گفتارنگار پیشنهاد دهید.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: مشکل یا نیاز
+      description: این قابلیت چه مشکلی را حل می‌کند؟ چه کسی از آن سود می‌برد؟
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: راه‌حل پیشنهادی
+      description: دوست دارید این قابلیت چطور کار کند؟
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: گزینه‌های جایگزین
+      description: راه‌حل‌های دیگری که در نظر گرفته‌اید.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: اطلاعات بیشتر
+      description: اسکرین‌شات، نمونه یا هر نکتهٔ دیگری که کمک می‌کند.
+    validations:
+      required: false
